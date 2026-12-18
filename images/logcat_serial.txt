@@ -1,0 +1,4 @@
+D/XTOOL debug(12263): series = X100PAD2-22676, type = 0x3c
+I/CrashReport(12263): [cocos2d-x] set user ID: X100PAD2-22676
+D/XTOOL debug(12263): series = X100PAD2-22676, type = 0x3c
+I/CrashReport(12263): [cocos2d-x] set user ID: X100PAD2-22676

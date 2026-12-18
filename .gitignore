@@ -1,0 +1,5 @@
+*.so
+*.bak
+*.dat
+build_*.py
+scratch*/
